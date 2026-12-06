@@ -89,15 +89,6 @@ RAG over indexed sources, LLM function calling, deterministic calculations and s
 
 ---
 
-### 📈 Activity
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prem790&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://streak-stats.demolab.com?user=Prem790&theme=tokyonight&hide_border=true" />
-</p>
-
-<div align="center">
-
 *Currently: shipping AI at work, hunting bugs in open source, and always happy to talk about systems that don't fall over.* 🛰️
 
 </div>
