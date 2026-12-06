@@ -1,94 +1,44 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Prem+Jadwani+%F0%9F%91%8B;Software+Engineer+%40+Value+AI+Labs;I+build+AI+systems+that+survive+production;From+client+problem+%E2%86%92+shipped+product" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Prem+Jadwani+%F0%9F%91%8B;Software+Engineer+%40+Value+AI+Labs;Backend+%26+AI+Systems;Forward+Deployed+Engineering" alt="Hi, I'm Prem Jadwani" />
 
-**Software Engineer · Forward Deployed & AI Systems · Bengaluru, India**
-
-<a href="https://linkedin.com/in/prem-jadwani-5b8748221"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://mern-portfolio-client-yaps.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:jadwaniprem12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+**Software Engineer** · Backend & AI Systems · Bengaluru, India
 
 </div>
 
 ---
 
-```console
-$ curl -s prem.dev/health | jq
-{
-  "service":   "prem-jadwani",
-  "status":    "🟢 shipping",
-  "role":      "Software Engineer @ Value AI Labs",
-  "focus":     ["LLM systems", "document AI", "backend platforms", "forward deployed engineering"],
-  "uptime":    "2 years in production",
-  "open_to":   "Backend / AI / Forward Deployed Engineer roles · Bengaluru or remote"
-}
-```
+### 🙋‍♂️ About me
 
-### 🧠 `whoami`
+Software engineer with 2 years of experience building backend and AI systems. At **Value AI Labs** I work directly with our founders and US clients, turning their problems into products, and I own them from the first conversation to production.
 
-I like the messy part of AI: the moment a model leaves the notebook and has to work for real people, on real data, every day.
-At **Value AI Labs** I work directly with our founders and US clients, turn fuzzy problems into designs, and own them end to end:
-from the first client call to the system running in production, with the tests and observability to keep it honest.
+I enjoy the part of AI most people skip: making LLM-powered systems reliable enough that people can depend on them every day. Previously at **Razorpay** and **STMicroelectronics**, and a graduate of **Thapar Institute**.
 
-**My rule:** treat the LLM as an unreliable component inside a reliable system. Validate everything, retry what's transient, checkpoint what's expensive.
+### 💼 What I work on
 
----
+- **Document AI:** a platform for US mortgage lenders that classifies 150–200-page scanned loan packages and flags missing pages, signatures and signatories
+- **LLM infrastructure:** a multi-provider execution platform with concurrency control, retries, checkpointing and observability
+- **AI engineering assurance:** automated checks for AI-assisted development across pull requests, CI and Kubernetes
 
-### 📜 `CHANGELOG.md`
+### 🌱 Open source
 
-| Version | Date | Release notes |
-|:--|:--|:--|
-| **v2.0** | Sep 2025 → now | 🚀 **Software Engineer @ Value AI Labs** · document AI for US mortgage lenders (150–200-page scanned packages, 66 document categories) · multi-provider LLM execution platform with concurrency, retries and checkpoints · AI engineering-assurance checks across PRs, CI and Kubernetes |
-| **v1.3** | 2025 | 🧩 **Freelance:** RAG-based AI assistant in English, Hindi and Hinglish for AstroKaya |
-| **v1.2** | Mar → Aug 2025 | ⚡ **SDE Intern @ Razorpay** · authorization platform and API performance |
-| **v1.1** | Jan → Mar 2025 | 🔬 **SDE Intern @ STMicroelectronics** · ML classifier and Airflow pipeline for failure-log triage |
-| **v1.0** | 2021 → 2025 | 🎓 **B.E. Computer Engineering, Thapar Institute** |
+- Contributor to **[Optics Framework](https://github.com/mozarkai/optics-framework)** by Mozark, a cross-platform test automation framework
 
----
-
-### 🔀 `git log --author=Prem --upstream`
-
-Open source I've found, fixed and shipped upstream:
-
-- ✅ **[mozarkai/optics-framework #1095](https://github.com/mozarkai/optics-framework/pull/1095)** (merged): templates whose names sanitized to the same filename silently overwrote each other in the REST server. Fixed with collision-proof filenames and regression tests.
-- 🔍 **mozarkai/optics-framework #1447** (in review): image-template `index` counted a row of icons out of order when one sat a pixel lower, so tests tapped the wrong element and still passed.
-
----
-
-### 🛠️ Things I've built
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[🗺️ Schemata](https://github.com/Prem790/schemata)**<br/>
-Describe a system in plain English and get UML diagrams back, streamed live.<br/>
-Diagram-as-code generation, a validate-and-repair loop before rendering, authentication, 103 passing tests, Docker on AWS.
-
-</td>
-<td width="50%" valign="top">
-
-**🔮 AI Astrologer** *(freelance, private)*<br/>
-Streaming assistant in English, Hindi and Hinglish.<br/>
-RAG over indexed sources, LLM function calling, deterministic calculations and safety checks, so it only answers from grounded data.
-
-</td>
-</tr>
-</table>
-
----
-
-### 🧰 Stack
+### 🛠️ Tech stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=ts,go,py,nodejs,nextjs,react,fastapi,postgres,redis,mongodb&perline=10" /><br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,gcp,azure,githubactions,linux,git&perline=10" />
+  <img src="https://skillicons.dev/icons?i=go,ts,py,nodejs,nextjs,react,fastapi,postgres,redis,mongodb&perline=10" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,gcp,azure,githubactions,linux,git&perline=9" />
 </p>
 
-<p align="center"><b>AI:</b> LLM apps · RAG · structured outputs · function calling · document AI · MCP</p>
 
----
 
-*Currently: shipping AI at work, hunting bugs in open source, and always happy to talk about systems that don't fall over.* 🛰️
+### 🤝 Let's connect
 
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/prem-jadwani-5b8748221"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:jadwaniprem12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mern-portfolio-client-yaps.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+</p>
+
+<p align="center">Open to backend, AI and forward deployed engineering roles.</p>
